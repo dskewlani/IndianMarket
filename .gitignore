@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+instrument_master.json
+autotrade_log.json
+autotrade_rules.json
+.env
+*.log

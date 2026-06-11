@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+requests
+websocket-client
+pyotp
+nsepython
